@@ -1,0 +1,15 @@
+.underline {
+    text-decoration: underline;
+}
+
+h1 {
+    color: pink;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+#Execute {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: pink;
+    size: 20px;
+}
